@@ -4,6 +4,11 @@
 
 Simple weather application designed to provide instant temperature information for various cities. Users can easily check the current weather with just one click.
 
+## What's new in this expansion
+- **Persistent Favorite Cities:** Save your frequently checked cities so they instantly appear with a star, persisting across app restarts using `@kit.ArkData`.
+- **Real HTTP Data Fetching:** Moved from static mock data to actual live temperature fetching using the Open-Meteo API via `@kit.NetworkKit`.
+- **Auto-Locate Current City:** Instantly fetch your local weather based on your smartwatch's GPS coordinates using `@kit.LocationKit`.
+
 # Preview
 
 <div>
